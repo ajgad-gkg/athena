@@ -1,4 +1,0 @@
-hello hi everybody
-hi so whats Parameters:
-  ParameterName:
-    Type: 
